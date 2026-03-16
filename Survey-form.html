@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey-form</title>
+</head>
+<body>
+   <div>
+    <fieldset style="width: 40%; background-color: bisque; color: black;">
+        <legend align="center" style="font-weight: 800; font-size: 30px;">Survey-form</legend>
+        <form name="Survey-form" action="Welcom.html" method="post"> 
+    Enter name:<input type="text"required placeholder="Name"><br><br>
+    Enter address:<textarea name="" id=""required placeholder="address"></textarea><br><br>
+    Enter Mo Number:<input type="number"required placeholder="phone number"min="0"><br><br>
+    Enter email id:<input type="email"required placeholder="email-id"><br><br>
+    Enter your city:<select size="1" name="city"><br><br>
+        <option>Indore</option>
+        <option selected>Shahdol</option>
+        <option>Rewa</option>
+        <option>Jabalpur</option>
+        <option>Mumbai</option>
+        <option disabled>Delhi</option>
+    </select>
+    <h3>Select your gender</h3>
+    Male<input type="radio" name="gender">
+   Female<input type="radio" name="gender"><br><br>
+   <h3>Choose your dob</h3>
+   <input type="date"><br><br>
+   <h3>Select your hobbies</h3>
+   <input type="checkbox" value="Playing cricet">playing cricet<br>
+   <input type="checkbox" value="watching muvie">watching muvie<br>
+   <input type="checkbox" value="listing musice">listing musice<br>
+   <input type="checkbox" value="reding book">reding book<br>
+   <input type="checkbox" value="exploring nature">exploring nature<br>
+   <input type="checkbox" value="Travling">Travling<br>
+   <input type="checkbox" value="Gaming">Gaming<br>
+   <input type="checkbox" value="cooking">cooking<br>
+   <input type="checkbox" value="danisng">danisng<br>
+   <br><br>
+   Select your occupation:<select size="1" name="occupation">
+    <option value="It Manager">It Manager</option>
+    <option value="It Tester">It Tester</option>
+    <option value="Front and devloper">Front and devloper</option>
+    <option value="Back and devloper">Back and devloper</option>
+    <option value="hr manager">Hr Manager</option>
+    <option value="relestion Manager">relestion Manager</option>
+    <option value="Visitor">Visitor</option>
+   </select><br><br>
+   <h3>Select your education</h3>
+   <select> 
+   <option value="MCA">MCA</option>
+   <option value="BSC">Bsc</option>
+   <option value="IIT">IIT</option>
+</select><br><br>
+Upload your photo:<input type="file"><br><br>
+<input type="submit"value="submit">
+<input type="reset" value="Reset">
+</form>
+</fieldset>
+   </div> 
+</body>
+</html>

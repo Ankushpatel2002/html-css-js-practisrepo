@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    *{
+      background-color: black;
+    }
+    .maincontainer{
+      text-align: center;
+      color: white;
+    }
+    .fa-solid{
+      border: 2px solid white;
+      padding: 8px;
+      background-color: white;
+      width:12px;
+      height: 0%;
+      align-items: center;
+    }
+    span{
+      color:aquamarine;
+      font-weight: bolder;
+    }
+    p{
+      color: white;
+    }
+    button{
+      background-color: red;
+      color: red;
+      width: 60px;
+      height: 20px;
+      /* padding: 10px; */
+    }
+    .btn{
+      display: flex;
+      border-radius: 50px;
+    }
+    #text{
+      position: relative;
+      bottom: 1rem;
+      font-family:Arial, Helvetica, sans-serif
+    }
+    .icon{
+      color: white;
+      display: flex;
+      gap: 2rem;
+    }
+    .table{
+      height: 400Px;
+      width: 30%;
+      border: 2px solid black;
+      background-color: white;
+      color:black;
+      position: absolute;
+      bottom: 7%;
+      left: 50%;
+      
+    }
+    h3{
+      position: absolute;
+      left: 20px;
+      background-color: white;
+      letter-spacing: 1px;
+    }
+    .input{
+      background-color: white;
+      color: black;
+      position: absolute;
+      left: 20px;
+    }
+    input[type=email]{
+      width: 90%;
+      border-radius: 4%;
+      padding: 12px 20px;
+      margin: 8px 0;
+      border: none;
+      border-bottom: 2px solid black;
+      background-color:white;
+    }
+    input[type=text]{
+      width: 90%;
+      border-radius: 4%;
+      padding: 12px 20px;
+      margin: 8px 0;
+      border: none;
+      border-bottom: 2px solid black;
+      background-color:white;
+    }
+    #New{
+      background-color:lightseagreen;
+      color: white;
+      padding: 3px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="maincontainer">
+    <h1>Contact Us</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Harum accusantium nobis illo <br>cumque vitae. Ex quod voluptatibus optio nostrum molestias.</p>
+  </div>
+  <div class="leftcontainer">
+    <i class="fa-solid fa-location-dot"></i>
+    <p><span>Address</span> <br>404570 AB road,<br>Vijay Nagar Indore <br>550250</p>
+    <i class="fa-solid fa-phone"></i>
+    <p><span>Phone</span><br>000-000-000</p>
+    <i class="fa-solid fa-envelope"></i>
+    <p><span>Email</span><br>ankukumar87@gmail.com</p>
+  </div>
+  <div class="btn">
+  <button>######</button><p id="text">&nbsp;&nbsp;&nbsp;Connect with us</p>
+  </div>
+  <div class="icon">
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-linkedin"></i>
+    <i class="fa-brands fa-instagram"></i>
+  </div>
+  <div class="table">
+     <h3>Send Message</h3><br><br><br>
+     <form class="input">
+      <input type="text"required placeholder="Full Name"><br>
+      <input type="email"required placeholder="Email"><br>
+      <input type="text"required placeholder="Type Your Message..."><br><br>
+      <button id="New">Send</button>
+     </form>
+  </div>
+</body>
+</html>

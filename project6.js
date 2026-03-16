@@ -1,0 +1,13 @@
+const quote = document.getElementById("quote");
+const author = document.getElementById("author");
+const api_url = "https://official-joke-api.appspot.com/random_joke";
+
+async function getquote(url) {
+    const response = await fetch(url);
+    var data = await response.json();
+
+    quote.innerHTML = data.setup;
+    author.innerHTML = data.type;
+}
+
+getquote(api_url);

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      *{
+         margin: 0%;
+      }
+      .maincontainer{
+         height: 85%;
+         width:93%;
+         background-color: aqua;
+         position:absolute;
+         z-index: 0;
+         padding: 3%;
+      }
+      .left{
+         height: 70%;
+         width: 60%;
+         background-color: white;
+         position: absolute;
+         z-index: 1;
+         box-sizing: border-box;
+         padding:2% ;
+      }
+      .right{
+         height: 70%;
+         width:30%;
+         background-color: blue;
+         position: absolute;
+         left:60%;
+         z-index: 1;
+         box-sizing: border-box;
+         padding: 7%;
+      }
+      input[type=text]{
+         border: none;
+         border-bottom: 1px solid black;
+         width: 30%;
+      }
+      input[type=number]{
+         border: none;
+         border-bottom: 1px solid black;
+         width: 30%;
+      }
+      input[type=email]{
+         border: none;
+         border-bottom: 1px solid black;
+         width: 30%;
+      }
+      button{
+         background-color:blue;
+         color:white;
+         padding: 1%;
+         border-radius: 20px;
+         width: 15%;
+          
+      }
+      button:hover{
+         background-color:  aqua;
+         color: black;
+      }
+      input:hover{
+         border-top: none;
+      }
+   </style>
+</head>
+<body>
+   <div class="maincontainer">
+      <h3>Contact with Us</h3><br>
+      <p>We would love to respond to your queries and help you succeed. <br> Feel free to get in touch with us.</p><br><br>
+         <div class="left">
+            <h4>Send your request</h4><br><br><br><br>
+            <form >
+               <input type="text" required placeholder="Name">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+               <input type="number" required placeholder="Phone number"><br><br><br><br><br><br> 
+              <input type="email" required placeholder="Email">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              <input type="text" required placeholder="Subject"><br><br><br> 
+          <textarea name="text">Massage</textarea><br><br><br> 
+          <button>Send</button> 
+            </form>
+         </div>
+         <div class="right">
+            <h3>Reach Us</h3><br>
+        <p>Email:&nbsp;&nbsp;anku@gmail.com</p> <br><br>
+        <p>Phone:&nbsp;&nbsp;8959982886</p> <br><br>
+        <p>Address:&nbsp;&nbsp;102 vijay nagr Ab rod Indore(M.p)484771</p><br><br>
+         </div>
+      </div>
+   </div>
+</body>
+</html>

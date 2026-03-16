@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <Style>
+        *{
+            font-family: Georgia, Times, 'Times New Roman', serif;
+            align-items: center;
+            position: relative;
+            bottom: 1px;
+        }
+        .container{
+            background-color: whitesmoke;
+            height: 200%;
+            width: 100%;
+            position: relative;
+            top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* margin: 1px 0; */
+        }
+        .leftcontiner{
+            background-color:aliceblue;
+            height: 200px;
+            width: 10%;
+            position: relative;
+            z-index: 1;
+            padding: 15%;
+            border-radius: 3% 0 0 3%;
+            box-shadow: 10% 10% 5% #bbb;
+        }
+        .rightcontainer{
+         background-color: tomato;
+         height: 200px;
+         width: 10%;
+         z-index: 1;
+         padding: 15%; 
+         color: white;
+         border-radius:0 3% 3% 0;
+         box-shadow:10px 10px 5px #bbb;
+      }
+      .text{
+         text-decoration: none;
+         color: black;
+         position: relative;
+         left: 30px;
+      }
+      button{
+         background-color:tomato;
+         color: black;
+         padding: 3%;
+         border-radius: 20px;
+         width: 70%;
+        position: relative;
+        left: 35px;
+      }
+      button:hover{
+        background-color:green;
+        color: yellow;  
+    }
+    input[type=email]{
+      width: 100%;
+      border-radius: 4%;
+      padding: 10px 20px;
+      margin: 5px 0;
+      border: none;
+      background-color: #ccc;
+    }
+    input[type=password]{
+      width: 100%;
+      border-radius: 4%;
+      padding: 10px 20px;
+      margin: 5px 0;
+      border: none;
+      background-color: #ccc;
+    } 
+    .fa-brands{
+      padding: 1%;
+      border:2px solid black ;
+      border-radius: 60%;
+      margin: 0 6%;
+    }
+    h1{
+      font-weight: 900;
+      text-align: center;
+    }
+    p{
+      position: relative;
+      left: 30px;
+    }
+        
+    </Style>
+</head>
+<body>
+   <div class="container">
+    <div class="leftcontiner">
+        <h1>Sign In</h1>
+         <i class="fa-brands fa-facebook-f"></i>
+         <i class="fa-brands fa-twitter"></i>
+         <i class="fa-brands fa-linkedin-in"></i>
+         <p>Or use your account</p>
+         <form class="new">
+            <input type="email"placeholder="Email"><br><br>
+            <input type="password"placeholder="password"><br><br>
+            <a class="text" href="#">Forget password?</a><br><br>
+            <button>Sign In</button>
+         </form>
+   </div> 
+   <div class="rightcontainer">
+    <h1>Hello,Friends!</h1>
+    <p>Enter your personal details and start journey width us.</p><br> 
+    <button><b>Sign Up</b></button>
+ </div>
+</div>
+</body>
+</html>
